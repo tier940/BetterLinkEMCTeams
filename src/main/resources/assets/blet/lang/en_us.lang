@@ -1,0 +1,38 @@
+key.categories.blet=Better Link EMC Teams
+key.blet.toggle=Toggle BLET
+
+# Main mod
+lang.blet.name=Better Link EMC Teams
+
+# Addons panel (in BLPC Addons hub)
+blpc.addons.projecte.tooltip=Third-party mod integration
+blpc.addons.projecte.title=ProjectE
+blpc.addons.projecte.no_party=Not in a party
+
+# Role panel
+blpc.addons.projecte.roles=EMC Roles
+blpc.addons.projecte.roles.tooltip=Set EMC deposit/withdraw roles
+blpc.addons.projecte.role_MEMBER=Member (deposit only)
+blpc.addons.projecte.role_ADMIN=Admin (deposit + withdraw)
+
+# Block link error messages
+blet.block_link.gui_fail.share_disabled=Sharing is disabled for this team
+
+# Share toggle buttons
+blpc.addons.projecte.share_emc=EMC Sharing
+blpc.addons.projecte.share_knowledge=Knowledge Sharing
+
+# Party share toggle buttons
+blpc.addons.projecte.party_emc_share=Party EMC Sharing
+blpc.addons.projecte.party_emc_share.tooltip=Toggle party-wide EMC sharing
+blpc.addons.projecte.party_knowledge_share=Party Knowledge Sharing
+blpc.addons.projecte.party_knowledge_share.tooltip=Toggle party-wide knowledge sharing
+
+# Confirm dialog
+blet.confirm.turn_off_emc=Turn off EMC Sharing?
+blet.confirm.turn_off_emc.message=This will stop sharing EMC with party members.
+blet.confirm.turn_off_knowledge=Turn off Knowledge Sharing?
+blet.confirm.turn_off_knowledge.message=This will stop sharing knowledge with party members.
+blet.trust.emcDeposit=Deposit
+blet.trust.emcWithdraw=Spend
+blet.trust.knowledgeShare=Knowledge

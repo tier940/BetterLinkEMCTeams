@@ -1,0 +1,37 @@
+key.categories.blet=Better Link EMC Teams
+key.blet.toggle=BLET トグル
+
+# Main mod
+lang.blet.name=Better Link EMC Teams
+
+# Addons panel (in BLPC Addons hub)
+blpc.addons.projecte.title=ProjectE
+blpc.addons.projecte.no_party=パーティに所属していません
+
+# Role panel
+blpc.addons.projecte.roles=EMC役割
+blpc.addons.projecte.roles.tooltip=EMC預け入れ/引き出しの役割を設定
+blpc.addons.projecte.role_MEMBER=メンバー（預け入れのみ）
+blpc.addons.projecte.role_ADMIN=管理者（預け入れ+引き出し）
+
+# ブロックリンクエラーメッセージ
+blet.block_link.gui_fail.share_disabled=このチームでは共有が無効化されています
+
+# Share toggle buttons
+blpc.addons.projecte.share_emc=EMC共有
+blpc.addons.projecte.share_knowledge=知識共有
+
+# Party share toggle buttons
+blpc.addons.projecte.party_emc_share=パーティEMC共有を無効
+blpc.addons.projecte.party_emc_share.tooltip=パーティ全体のEMC共有を切り替え
+blpc.addons.projecte.party_knowledge_share=パーティ知識共有を無効
+blpc.addons.projecte.party_knowledge_share.tooltip=パーティ全体の知識共有を切り替え
+
+# Confirm dialog
+blet.confirm.turn_off_emc=EMC共有を無効にしますか？
+blet.confirm.turn_off_emc.message=これにより、パーティメンバーとのEMC共有が停止します。
+blet.confirm.turn_off_knowledge=知識共有を無効にしますか？
+blet.confirm.turn_off_knowledge.message=これにより、パーティメンバーとの知識共有が停止します。
+blet.trust.emcDeposit=入金
+blet.trust.emcWithdraw=消費
+blet.trust.knowledgeShare=知識

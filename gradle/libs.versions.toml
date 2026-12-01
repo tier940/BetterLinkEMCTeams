@@ -1,0 +1,11 @@
+[versions]
+modularui = "3.1.6"
+blpc = "9945560" # 0.19.0
+projecte = "2702991" # 1.4.1
+projectex = "3014173" # 1.2.0.40
+
+[libraries]
+modularui = { module = "com.cleanroommc:modularui", version.ref = "modularui" }
+blpc = { module = "curse.maven:better-link-party-claim-1530505", version.ref = "blpc" }
+projecte = { module = "curse.maven:projecte-226410", version.ref = "projecte" }
+projectex = { module = "curse.maven:projectex-311378", version.ref = "projectex" }

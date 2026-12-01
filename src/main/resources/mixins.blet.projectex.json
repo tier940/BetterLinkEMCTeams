@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.github.gtexpert.blet.mixins.projectex",
+  "refmap": "mixins.blet.refmap.json",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "OfflineKnowledgeProviderMixin",
+    "ContainerLinkMixin",
+    "BlockLinkMixin",
+    "TileLinkMixin",
+    "TilePowerFlowerMixin"
+  ]
+}

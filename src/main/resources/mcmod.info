@@ -1,0 +1,16 @@
+[{
+    "modid": "${modid}",
+    "name": "${modname}",
+    "description": "Integrates ProjectE's EMC and Knowledge with BetterLinkPartyClaim's Party system. Serves as a reference implementation for BLPC Addon development.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "logoFile": "",
+    "url": "",
+    "authorList": ["GTExpert Contributors"],
+    "credits": "",
+    "dependencies": [
+        "blpc",
+        "modularui",
+        "projecte"
+    ]
+}]
