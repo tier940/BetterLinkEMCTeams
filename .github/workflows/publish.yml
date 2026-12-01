@@ -18,15 +18,15 @@ on:
 
 env:
   # link to the changelog with a format code for the version
-  CHANGELOG_LOCATION: "Changelog is available [here](https://github.com/${{ github.repository }}/releases/tag/BetterLinkPartyClaim-v${{ github.event.inputs.version }}-${{ github.event.inputs.release_type }})"
+  CHANGELOG_LOCATION: "Changelog is available [here](https://github.com/${{ github.repository }}/releases/tag/BetterLinkEMCTeams-v${{ github.event.inputs.version }}-${{ github.event.inputs.release_type }})"
   # Version of the mod
   FULL_VERSION: "${{ github.event.inputs.version }}-${{ github.event.inputs.release_type }}"
   # type of release
-  NAME: "BetterLinkPartyClaim"
+  NAME: "BetterLinkEMCTeams"
 
   # Curseforge and Modrinth project IDs
-  CURSEFORGE_PROJECT_ID: "1530505"
-  MODRINTH_PROJECT_ID: "nLLpONzt"
+  CURSEFORGE_PROJECT_ID: "1844259"
+  # MODRINTH_PROJECT_ID: "nLLpONzt"
 
 concurrency:
   group: publish-${{ github.ref }}
@@ -79,19 +79,15 @@ jobs:
           github-draft: false
           github-prerelease: false
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          modrinth-id: ${{ env.MODRINTH_PROJECT_ID }}
-          modrinth-token: "${{ secrets.MODRINTH_API_KEY }}"
-          modrinth-dependencies: |
-            Ecvd12QC(required)
-            G1ckZuWK(required)
-            lfHFW1mp(recommended)
+          # modrinth-id: ${{ env.MODRINTH_PROJECT_ID }}
+          # modrinth-token: "${{ secrets.MODRINTH_API_KEY }}"
+          # modrinth-dependencies: |
+          #   Ecvd12QC(required)
+          #   G1ckZuWK(required)
+          #   lfHFW1mp(recommended)
           curseforge-id: ${{ env.CURSEFORGE_PROJECT_ID }}
           curseforge-token: "${{ secrets.CURSEFORGE_API_KEY }}"
-          curseforge-dependencies: |
-            modularui(required)
-            mixin-booter(required)
-            better-questing-unofficial(recommended)
-            journeymap(recommended)
+          # curseforge-dependencies: |
           files: |
             build/libs/!(*-@(dev|sources|javadoc)).jar
             build/libs/*-@(sources).jar
